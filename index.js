@@ -1,10 +1,10 @@
 const http = require('http');
-const port = 3000;
 
 const server = http.createServer((req, res) => {
-  res.end('Hello from Docker + GitHub!');
+  res.writeHead(200);
+  res.end('Hello! This is the UPDATED Node.js app!');
 });
 
-server.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
+server.listen(3000, () => {
+  console.log('Server running on port 3000');
 });
